@@ -1,7 +1,7 @@
 # Navigation
 
 ## ReleaseAuth
-* Using organisation services
+* Getting started with organisation services
 
 ## ReleaseNetworks URLs and IP addresses
 * Required URLs
