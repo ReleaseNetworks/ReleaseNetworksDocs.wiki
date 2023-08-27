@@ -6,3 +6,5 @@
 ## ReleaseNetworks URLs and IP addresses
 * Required URLs
 * Optional URLs
+
+## Working with IPv6
