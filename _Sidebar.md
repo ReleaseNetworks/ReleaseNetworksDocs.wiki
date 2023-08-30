@@ -1,6 +1,6 @@
 # Navigation
 
-## ReleaseAuth
+## ReleaseCloud for organisations
 * Getting started with organisation services
 
 ## ReleaseNetworks URLs and IP addresses
